@@ -1,25 +1,25 @@
 # GitHub Traffic Snapshot
 
 - Repository: iawnfoanaowt/OneFind
-- Snapshot: 2026-12-02T13:56:28Z
+- Snapshot: 2026-12-03T18:16:02Z
 - Archive start date: 2026-05-06
 
 ## Totals
 
 | Metric | Value | Meaning |
 |---|---:|---|
-| Release asset downloads | 1627 | All-time cumulative downloads across uploaded release assets |
-| Archived repository views | 3501 | De-duplicated daily page views from archive start date onward |
-| Recent 14-day repository views | 55 | GitHub API rolling traffic window |
-| Recent 14-day unique visitors | 25 | GitHub API rolling traffic window |
+| Release asset downloads | 1631 | All-time cumulative downloads across uploaded release assets |
+| Archived repository views | 3505 | De-duplicated daily page views from archive start date onward |
+| Recent 14-day repository views | 56 | GitHub API rolling traffic window |
+| Recent 14-day unique visitors | 26 | GitHub API rolling traffic window |
 
 ## Release Asset Downloads
 
 | Release | Published | Asset | Cumulative downloads |
 |---|---|---|---:|
-| v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFind-macos-arm64-v1.8.dmg | 39 |
+| v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFind-macos-arm64-v1.8.dmg | 41 |
 | v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFindInstaller_1.8.exe | 311 |
-| v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFind-macos-arm64-v1.7.dmg | 134 |
+| v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFind-macos-arm64-v1.7.dmg | 136 |
 | v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFindInstaller-windows_1.7.exe | 718 |
 | v1.6.2026.11705 | 2026-04-26T15:04:28Z | OneFindInstaller_1.6.exe | 176 |
 | v1.5.2026.10704 | 2026-04-16T08:24:20Z | OneFindInstaller_1.5.exe | 109 |
@@ -32,7 +32,6 @@
 
 | Day UTC | Views | Unique visitors |
 |---|---:|---:|
-| 2026-11-02 | 2 | 2 |
 | 2026-11-03 | 5 | 2 |
 | 2026-11-04 | 1 | 1 |
 | 2026-11-05 | 3 | 3 |
@@ -62,3 +61,4 @@
 | 2026-11-29 | 4 | 4 |
 | 2026-11-30 | 0 | 0 |
 | 2026-12-01 | 20 | 2 |
+| 2026-12-02 | 4 | 4 |
