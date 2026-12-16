@@ -1,7 +1,7 @@
 # GitHub Traffic Snapshot
 
 - Repository: iawnfoanaowt/OneFind
-- Snapshot: 2026-12-15T12:45:50Z
+- Snapshot: 2026-12-16T07:42:57Z
 - Archive start date: 2026-05-06
 
 ## Totals
@@ -10,8 +10,8 @@
 |---|---:|---|
 | Release asset downloads | 1659 | All-time cumulative downloads across uploaded release assets |
 | Archived repository views | 3523 | De-duplicated daily page views from archive start date onward |
-| Recent 14-day repository views | 42 | GitHub API rolling traffic window |
-| Recent 14-day unique visitors | 16 | GitHub API rolling traffic window |
+| Recent 14-day repository views | 22 | GitHub API rolling traffic window |
+| Recent 14-day unique visitors | 14 | GitHub API rolling traffic window |
 
 ## Release Asset Downloads
 
@@ -32,8 +32,6 @@
 
 | Day UTC | Views | Unique visitors |
 |---|---:|---:|
-| 2026-11-14 | 8 | 3 |
-| 2026-11-15 | 2 | 2 |
 | 2026-11-16 | 4 | 4 |
 | 2026-11-17 | 5 | 2 |
 | 2026-11-18 | 3 | 3 |
@@ -62,3 +60,5 @@
 | 2026-12-11 | 4 | 4 |
 | 2026-12-12 | 2 | 2 |
 | 2026-12-13 | 1 | 1 |
+| 2026-12-14 | 0 | 0 |
+| 2026-12-15 | 0 | 0 |
