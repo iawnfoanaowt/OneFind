@@ -1,15 +1,15 @@
 # GitHub Traffic Snapshot
 
 - Repository: iawnfoanaowt/OneFind
-- Snapshot: 2026-12-22T21:31:41Z
+- Snapshot: 2026-12-23T21:22:12Z
 - Archive start date: 2026-05-06
 
 ## Totals
 
 | Metric | Value | Meaning |
 |---|---:|---|
-| Release asset downloads | 1665 | All-time cumulative downloads across uploaded release assets |
-| Archived repository views | 3535 | De-duplicated daily page views from archive start date onward |
+| Release asset downloads | 1666 | All-time cumulative downloads across uploaded release assets |
+| Archived repository views | 3536 | De-duplicated daily page views from archive start date onward |
 | Recent 14-day repository views | 28 | GitHub API rolling traffic window |
 | Recent 14-day unique visitors | 16 | GitHub API rolling traffic window |
 
@@ -18,7 +18,7 @@
 | Release | Published | Asset | Cumulative downloads |
 |---|---|---|---:|
 | v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFind-macos-arm64-v1.8.dmg | 58 |
-| v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFindInstaller_1.8.exe | 321 |
+| v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFindInstaller_1.8.exe | 322 |
 | v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFind-macos-arm64-v1.7.dmg | 136 |
 | v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFindInstaller-windows_1.7.exe | 719 |
 | v1.6.2026.11705 | 2026-04-26T15:04:28Z | OneFindInstaller_1.6.exe | 177 |
@@ -32,7 +32,6 @@
 
 | Day UTC | Views | Unique visitors |
 |---|---:|---:|
-| 2026-11-22 | 3 | 2 |
 | 2026-11-23 | 0 | 0 |
 | 2026-11-24 | 2 | 2 |
 | 2026-11-25 | 0 | 0 |
@@ -62,3 +61,4 @@
 | 2026-12-19 | 1 | 1 |
 | 2026-12-20 | 1 | 1 |
 | 2026-12-21 | 3 | 2 |
+| 2026-12-22 | 1 | 1 |

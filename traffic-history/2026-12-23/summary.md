@@ -1,0 +1,64 @@
+# GitHub Traffic Snapshot
+
+- Repository: iawnfoanaowt/OneFind
+- Snapshot: 2026-12-23T21:22:12Z
+- Archive start date: 2026-05-06
+
+## Totals
+
+| Metric | Value | Meaning |
+|---|---:|---|
+| Release asset downloads | 1666 | All-time cumulative downloads across uploaded release assets |
+| Archived repository views | 3536 | De-duplicated daily page views from archive start date onward |
+| Recent 14-day repository views | 28 | GitHub API rolling traffic window |
+| Recent 14-day unique visitors | 16 | GitHub API rolling traffic window |
+
+## Release Asset Downloads
+
+| Release | Published | Asset | Cumulative downloads |
+|---|---|---|---:|
+| v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFind-macos-arm64-v1.8.dmg | 58 |
+| v1.8.2026.22201 | 2026-08-11T11:28:45Z | OneFindInstaller_1.8.exe | 322 |
+| v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFind-macos-arm64-v1.7.dmg | 136 |
+| v1.7.2026.13301 | 2026-05-12T13:33:59Z | OneFindInstaller-windows_1.7.exe | 719 |
+| v1.6.2026.11705 | 2026-04-26T15:04:28Z | OneFindInstaller_1.6.exe | 177 |
+| v1.5.2026.10704 | 2026-04-16T08:24:20Z | OneFindInstaller_1.5.exe | 110 |
+| v1.5.2026.10609 | 2026-04-16T08:11:49Z | OneFindInstaller_1.5.exe | 4 |
+| v1.4.2026.10104 | 2026-04-11T14:47:23Z | KnowledgeBaseGatewayInstaller.exe | 83 |
+| v1.2.2026.10009 | 2026-04-10T12:55:08Z | KnowledgeBaseGatewayInstaller.exe | 32 |
+| v1.1.2026.9903 | 2026-04-09T13:52:18Z | KnowledgeBaseGatewayInstaller.exe | 25 |
+
+## Archived Daily Views
+
+| Day UTC | Views | Unique visitors |
+|---|---:|---:|
+| 2026-11-23 | 0 | 0 |
+| 2026-11-24 | 2 | 2 |
+| 2026-11-25 | 0 | 0 |
+| 2026-11-26 | 4 | 4 |
+| 2026-11-27 | 1 | 1 |
+| 2026-11-28 | 12 | 4 |
+| 2026-11-29 | 4 | 4 |
+| 2026-11-30 | 0 | 0 |
+| 2026-12-01 | 20 | 2 |
+| 2026-12-02 | 4 | 4 |
+| 2026-12-03 | 2 | 1 |
+| 2026-12-04 | 0 | 0 |
+| 2026-12-05 | 0 | 0 |
+| 2026-12-06 | 0 | 0 |
+| 2026-12-07 | 0 | 0 |
+| 2026-12-08 | 1 | 1 |
+| 2026-12-09 | 1 | 1 |
+| 2026-12-10 | 7 | 1 |
+| 2026-12-11 | 4 | 4 |
+| 2026-12-12 | 2 | 2 |
+| 2026-12-13 | 1 | 1 |
+| 2026-12-14 | 0 | 0 |
+| 2026-12-15 | 0 | 0 |
+| 2026-12-16 | 0 | 0 |
+| 2026-12-17 | 5 | 1 |
+| 2026-12-18 | 2 | 2 |
+| 2026-12-19 | 1 | 1 |
+| 2026-12-20 | 1 | 1 |
+| 2026-12-21 | 3 | 2 |
+| 2026-12-22 | 1 | 1 |
